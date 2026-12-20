@@ -117,6 +117,10 @@ Please provide corresponding arguments for `pretrained-model`, `lstm-dim`, `use-
 model. This will run test for all data available in `data-path` directory.
 
 
+## Star History
+
+[![Punctuation Restoration Star History](https://api.star-history.com/svg?repos=maveryn/punctuation-restoration&type=date&legend=top-left)](https://www.star-history.com/#maveryn/punctuation-restoration&type=date&legend=top-left)
+
 ## Cite this work
 
 ```
